@@ -226,9 +226,14 @@ SEIYA — freight and cargo service, Singapore
 
 Find a provider or a product across every vertical of this hub and order it. Ask in your own words.
 
-- Register a company in Singapore
-- Accounting and bookkeeping in Singapore
-- Ship cargo from Singapore
+- Company incorporation Singapore
+- Company registration in Singapore for foreigners
+- Corporate secretary Singapore
+- Shipping Singapore to Indonesia
+- Shipping Singapore to Malaysia
+- Shipping Singapore to China
+- Shipping Singapore to the Philippines
+- Shipping Singapore to Thailand
 - Find a provider or a product
 - Place an order
 - Check an order

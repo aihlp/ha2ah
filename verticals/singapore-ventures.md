@@ -90,6 +90,9 @@ Singapore Angel Network — invests in Pre-Seed; Seed; Series A startups in Cryp
 
 Find a provider or a product across every vertical of this hub and order it. Ask in your own words.
 
+- Angel investors Singapore
+- How to find investors in Singapore
+- Deep tech investors Singapore
 - Find a provider or a product
 - Place an order
 - Check an order

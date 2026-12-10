@@ -105,6 +105,11 @@ Haina Million — financial service, Kowloon
 
 Find a provider or a product across every vertical of this hub and order it. Ask in your own words.
 
+- Company registration Hong Kong
+- Company secretary services Hong Kong
+- Sourcing agent Hong Kong
+- Trade finance company Hong Kong
+- Hong Kong to Singapore shipping
 - Find a provider or a product
 - Place an order
 - Check an order

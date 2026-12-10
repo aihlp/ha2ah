@@ -54,6 +54,7 @@ Hashkey Capital — invests in Seed; Series A startups in Crypto & Web3; Enterpr
 
 Find a provider or a product across every vertical of this hub and order it. Ask in your own words.
 
+- Seed funding Hong Kong
 - Find a provider or a product
 - Place an order
 - Check an order
