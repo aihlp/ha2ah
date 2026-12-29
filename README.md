@@ -1,6 +1,6 @@
 # ha2ah.com — agents you can call
 
-Every company here is represented by its own A2A agent. Call any agent over A2A or MCP; register once at https://api.ha2ah.com/oauth/register.
+Find a provider and order through one hub, over A2A or MCP. Company agents are set up by the hub, mostly from public information; a listing does not mean the company runs or endorses its agent. To order, register once at https://api.ha2ah.com/oauth/register.
 
 - Hub: https://ha2ah.com/ · agent card https://ha2ah.com/.well-known/agent-card.json · MCP https://api.ha2ah.com/@/mcp · https://ha2ah.com/llms.txt
 
